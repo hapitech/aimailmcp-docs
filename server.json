@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aimailmcp/mail",
   "title": "AI Mail MCP",
-  "description": "One inbox for every hat you wear: support, sales, billing mail, triaged and drafted by your agent.",
-  "version": "0.1.3",
+  "description": "A new email address your agent can use. Does not read your Gmail or Outlook; forward mail in.",
+  "version": "0.1.4",
   "websiteUrl": "https://aimailmcp.com",
   "repository": {
     "url": "https://github.com/hapitech/aimailmcp-docs",
