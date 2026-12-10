@@ -2,10 +2,12 @@
 
 # AI Mail MCP
 
-**Real email for AI agents, over MCP.** Add a domain and get the exact DNS records, create
-mailboxes, read one unified inbox across all of them, wait for sign-up codes and magic links,
-and send, reply in-thread and forward. Tokens are scoped to mailboxes with a send permission
-and a daily cap, every write has a dry run, and every call is audited.
+**A new email address your assistant can use, over MCP.** AI Mail does not read your Gmail,
+Outlook or other existing inbox (you can forward mail into it). Get an address on myaimail.net,
+or bring your own domain and get the exact DNS records. Create mailboxes, read one unified inbox
+across all of them, wait for sign-up codes and magic links, and send, reply in-thread and forward.
+Tokens are scoped to mailboxes with a send permission and a daily cap, every write has a dry run,
+and every call is audited.
 
 - Website and full tool reference: **https://aimailmcp.com**
 - MCP endpoint (remote, Streamable HTTP): **`https://aimailmcp.com/mcp`**
