@@ -2,12 +2,17 @@
 
 # AI Mail MCP
 
-**A new email address your assistant can use, over MCP.** AI Mail does not read your Gmail,
-Outlook or other existing inbox (you can forward mail into it). Get an address on myaimail.net,
-or bring your own domain and get the exact DNS records. Create mailboxes, read one unified inbox
-across all of them, wait for sign-up codes and magic links, and send, reply in-thread and forward.
-Tokens are scoped to mailboxes with a send permission and a daily cap, every write has a dry run,
-and every call is audited.
+**New email addresses on your own domain for your agent, over MCP.** Point the MX records of your
+domain at AI Mail, create as many inboxes as you need, and your agent keeps tabs on all of them in one
+place. AI Mail does not read your existing Gmail, Outlook or other inbox (you can forward mail in).
+Read one unified inbox across every mailbox, wait for sign-up codes and magic links, and send, reply
+in-thread and forward. Tokens are scoped to mailboxes with a send permission and a daily cap, every
+write has a dry run, and every call is audited.
+
+**Pricing:** $3 a year per address. 600 emails a month included per address. Sending beyond that is
+$0.80 per 1,000. Receiving is never refused or delayed, and tool calls are free. Each address also
+includes 1 GB of storage (then $0.10 per GB a month) and 1,000 model checks a month (then about $0.50
+per 1,000). Prepaid, no subscription, $3 minimum payment. Try it free for 15 days in a sandbox, no card.
 
 - Website and full tool reference: **https://aimailmcp.com**
 - MCP endpoint (remote, Streamable HTTP): **`https://aimailmcp.com/mcp`**

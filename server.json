@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aimailmcp/mail",
   "title": "AI Mail MCP",
-  "description": "A new email address your agent can use. Does not read your Gmail or Outlook; forward mail in.",
-  "version": "0.1.4",
+  "description": "Email addresses on your own domain for your agent, $3 a year each. Not for Gmail or Outlook.",
+  "version": "0.1.6",
   "websiteUrl": "https://aimailmcp.com",
   "repository": {
     "url": "https://github.com/hapitech/aimailmcp-docs",
