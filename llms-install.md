@@ -2,6 +2,9 @@
 
 AI Mail MCP is a hosted, remote MCP server. Nothing is downloaded or built.
 
+AI Mail gives the user a new email address that the assistant can use. It does not read the user's
+Gmail, Outlook or other existing inbox (they can forward mail into it).
+
 ## 1. Add the server
 
 If the client supports remote Streamable HTTP servers, add:
